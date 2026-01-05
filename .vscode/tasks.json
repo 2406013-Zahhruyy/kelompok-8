@@ -1,0 +1,32 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build C++ (Legacy OpenGL)",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-g",
+                "${file}",
+                "-o",
+                "${workspaceFolder}\\bin\\${fileBasenameNoExtension}.exe",
+                "-I", "${workspaceFolder}\\include",
+                "-L", "${workspaceFolder}\\lib",
+                "-lfreeglut",
+                "-lopengl32",
+                "-lglu32"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        }
+    ]
+}
+
+// Output ke folder ke bin 
+// "${workspaceFolder}\\bin\\${fileBasenameNoExtension}.exe",
+
+// output di folder yang sama dengan source code
+// "${fileDirname}\\${fileBasenameNoExtension}.exe", 
